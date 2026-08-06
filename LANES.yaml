@@ -1,0 +1,123 @@
+lane_contract_version: '1.0'
+manifest_revision: 1
+owner:
+  owner_id: bathwater-failures
+  display_name: Bathwater Failures
+  scope_type: repository
+  charter_ref: CHARTER.md
+  governance_refs:
+  - AGENTS.md
+  authoritative_state_refs:
+  - CHARTER.md
+  - README.md
+lanes:
+- id: '1'
+  label: Lane 1
+  ordinal: 1
+  kind: progress
+  title: Cross-domain correspondence at checkable grade
+  north_star: true
+  purpose: Establish, at a grade an outsider can check, what cross-domain mathematical correspondences
+    actually hold - including which fail, precisely how, and which were searched for and found absent.
+  purpose_type: north_star
+  relation_to_lane_1: primary_operational_expression
+  environment: Published mathematics across domains, and the mechanisms of engineered and natural systems
+    that may instantiate it.
+  beneficiaries:
+  - researchers and agents doing cross-domain work
+  - NBL member repositories
+  - Joe
+  admission:
+    posture: governed
+    authority_ref: AGENTS.md
+  execution_posture: automation_eligible
+  health_profile: run_observed
+  directed_flow: null
+  authoritative_work_refs:
+  - CHARTER.md
+  - README.md
+  durable_outputs:
+  - Characterizations of what a mechanism's mathematics is; how two things relate, stated with the structure
+    that witnesses it; and patterns searched for across a stated denominator and found absent.
+  eligible_outputs:
+  - Characterizations of what a mechanism's mathematics is; how two things relate, stated with the structure
+    that witnesses it; and patterns searched for across a stated denominator and found absent.
+  forbidden_outputs:
+  - another owner's canon or authoritative state
+  - automation enrollment, activation, cadence, trigger, or scheduler state
+  - an external action without exact direct-chat authorization
+  - a characterization of a research program rather than of a correspondence
+  - a methodological conclusion, which AI Epistemology owns
+  control:
+    state: active
+    in_flight_policy: continue_current
+    control_revision: 1
+    scheduling_preference: normal
+    changed_at: '2026-08-05T00:00:00-05:00'
+    changed_by: Joe direct chat, 2026-08-05
+    authority_ref: WI-145
+    reason: Stand up the cross-domain characterization lane at repository creation
+  provenance: &id001
+    revision: 1
+    approved_at: '2026-08-05T00:00:00-05:00'
+    approved_by: Joe direct chat, 2026-08-05
+- id: A
+  label: Lane A
+  letter: A
+  kind: stewardship
+  title: Bathwater Failures stewardship
+  north_star: false
+  purpose: Keep the ledgers honest, the vocabulary non-drifting, and the pointers alive.
+  purpose_type: integrated_stewardship
+  relation_to_lane_1: stewardship_of_owner
+  environment: This repository's own record and its pointers into sibling repositories.
+  beneficiaries:
+  - Joe
+  - future readers and agents
+  admission:
+    posture: governed
+    authority_ref: AGENTS.md
+  execution_posture: automation_eligible
+  health_profile: run_observed
+  directed_flow: null
+  authoritative_work_refs:
+  - CHARTER.md
+  - README.md
+  durable_outputs:
+  - Ledger, vocabulary, and pointer maintenance that preserves the record without changing any characterization.
+  eligible_outputs:
+  - Ledger, vocabulary, and pointer maintenance that preserves the record without changing any characterization.
+  forbidden_outputs:
+  - another owner's canon or authoritative state
+  - automation enrollment, activation, cadence, trigger, or scheduler state
+  - an external action without exact direct-chat authorization
+  - any change to a characterization or its grade
+  control:
+    state: active
+    in_flight_policy: continue_current
+    control_revision: 1
+    scheduling_preference: normal
+    changed_at: '2026-08-05T00:00:00-05:00'
+    changed_by: Joe direct chat, 2026-08-05
+    authority_ref: WI-145
+    reason: Stand up stewardship at repository creation
+  provenance: *id001
+  stewardship_obligations:
+  - coordination
+  - control
+  - audit
+  - intelligence_adaptation
+  - policy_identity
+  - escalation
+extensions:
+  operating_architecture:
+    contract_version: '1.0'
+    operating_contract_refs:
+    - AGENTS.md
+    work_state_refs:
+    - README.md
+    channel_contract_refs: []
+    lane_a_portfolio_refs:
+    - CHARTER.md
+    return_contract_refs:
+    - CHARTER.md
