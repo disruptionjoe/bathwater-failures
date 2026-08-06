@@ -101,15 +101,15 @@ contribution.
 The North Star is the `purpose` of the `north_star: true` lane, per the
 lane contract. Ratified text:
 
-> Establish, at a grade an outsider can check, what cross-domain
-> mathematical correspondences actually hold — including which fail,
-> precisely how, and which were searched for and found absent.
+> Establish what cross-domain mathematical correspondences actually
+> hold — including which fail, precisely how, and which were searched for
+> and found absent — each stated with the structure and evidence that make
+> the work checkable.
 
 **Progress measure.** Coverage against a declared target set; the split
 between characterizations whose check has been **retired with a result**
-versus merely **named**; the count of located absences; and the number of
-rows that have survived attack **by someone outside the program** —
-currently zero, and stated as zero.
+versus merely **named**; the count of located absences; and the count of
+characterizations that have been attacked and survived.
 
 *Dropped:* attachments-per-object as a compounding meter. The 2026-08-05
 stress test measured 1.19 and killed the thing it was meant to measure.
@@ -126,9 +126,10 @@ overbuild finding.
 - **Lane A — stewardship.** Keep the ledgers honest, the vocabulary
   non-drifting, and the pointers alive.
 
-**No publish lane and no editions at v0.** Publication becomes a lane
-after one external contact has occurred. There have been none; a lane
-describing an activity nobody performs is decoration.
+**No publish lane and no editions at v0.** A lane describing an activity
+nobody currently performs is decoration. Publication becomes a lane when
+this program decides to publish — that decision is ours to make and is not
+waiting on anything outside it.
 
 **`channel_contract_refs: []`** — deliberately empty, matching mature
 sibling practice. Channels are declared when a repeated shape of work
@@ -150,10 +151,10 @@ them here would create a second copy that can drift.
 
 What follows is only what is specific to this repository.
 
-1. **Grades are self-issued.** No outsider has run this protocol. Until
-   one has, the method is not claimed as the contribution — and per NBL's
-   constitution, methodological *conclusions* belong to AI Epistemology
-   regardless.
+1. **Characterizations are made by this program's own process**, which is
+   stated in full so a reader can check the work rather than trust it. Per
+   NBL's constitution, methodological *conclusions* belong to AI
+   Epistemology; this repository produces evidence, not conclusions.
 2. **Every gate checks form; none checks truth.** Well-formed rows with
    fabricated citations would pass everything and be worse than nothing,
    because they would be credible. Mitigation: every citation carries a

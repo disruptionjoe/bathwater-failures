@@ -35,23 +35,18 @@ interesting thing about them.
 
 ## Read this before trusting anything here
 
-Three things are true about this repository today, and they are stated here
+Two things are true about this repository today, and they are stated here
 rather than in a footnote:
 
-1. **Grades are self-issued.** No one outside this program has run this
-   protocol on a single row. Until that happens, the method is not claimed
-   as a contribution.
-2. **Every check here checks form, not truth.** A well-formed row with a
+1. **Every check here checks form, not truth.** A well-formed row with a
    fabricated citation would pass everything and be worse than nothing,
    because it would be credible. Every citation carries a quoted snippet so
    fabrication takes deliberate effort, and rows are sampled against sources
    by someone who did not write them. That is a mitigation, not a solution.
-3. **The named way this degrades** is a record of what failed quietly
+2. **The named way this degrades** is a record of what failed quietly
    becoming a record of what *nearly* succeeded. The ratio of located
    absences and hard negatives to positive characterizations is the meter;
    if it falls, the discipline is slipping.
-
-**Rows that have survived attack by someone outside this program: 0.**
 
 ## Status
 

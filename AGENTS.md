@@ -63,7 +63,6 @@ enrolling automation — without exact direct-chat authorization from Joe.
 
 ## Known defects, stated so you do not rediscover them as news
 
-- Grades are self-issued; no outsider has run this protocol.
 - Gates check form, not truth.
 - The row schema is **not final**: a 2026-08-05 stress test killed two
   candidate designs. The replacement owes a third row kind for

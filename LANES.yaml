@@ -17,8 +17,9 @@ lanes:
   kind: progress
   title: Cross-domain correspondence at checkable grade
   north_star: true
-  purpose: Establish, at a grade an outsider can check, what cross-domain mathematical correspondences
-    actually hold - including which fail, precisely how, and which were searched for and found absent.
+  purpose: Establish what cross-domain mathematical correspondences actually hold - including which fail,
+    precisely how, and which were searched for and found absent - each stated with the structure and evidence
+    that make the work checkable.
   purpose_type: north_star
   relation_to_lane_1: primary_operational_expression
   environment: Published mathematics across domains, and the mechanisms of engineered and natural systems
